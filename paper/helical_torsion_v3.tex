@@ -1,0 +1,106 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,graphicx,booktabs,geometry,hyperref,tabularx}
+\geometry{margin=1in}
+\newcommand{\Hk}{\mathcal{H}}
+\title{\textbf{Spacetime Torsion from Helical Vortex Motion:\\ an Einstein--Cartan Derivation, Cosmological Consequences,\\ and Falsifiable Tests for DESI}}
+\author{E. Rudy Westerneng\\ Independent Researcher, Barrie, Ontario\\ \texttt{rwesterneng@gmail.com}}
+\date{Revised draft v3 --- supersedes Zenodo 10.5281/zenodo.17501444 and 10.5281/zenodo.17508469}
+\begin{document}\maketitle
+\begin{abstract}
+We state the hypothesis that \emph{spacetime torsion in the late universe is sourced by helical vortex motion of matter} and derive its consequences in the simplest theory where torsion is tied to matter, Einstein--Cartan (EC) gravity. Coarse-graining the spin current of vortical eddies shows that the only torsion component compatible with large-scale homogeneity and isotropy that vortical motion can source is the axial (totally antisymmetric) mode, whose amplitude is proportional to the mean kinetic helicity $\langle\mathbf v\cdot(\nabla\times\mathbf v)\rangle$. Solving the EC field equations for a Friedmann--Lema\^itre--Robertson--Walker (FLRW) metric with general isotropic torsion (verified symbolically, and consistent with Kranas et al.\ 2019), we find: (i) axial torsion enters the Friedmann equation as a positive energy density $3B^2/4\kappa$ with $w=-1/3$ when freely evolving; (ii) it does not directly accelerate the expansion; (iii) if its evolution departs from $B\propto a^{-1}$ it exchanges energy with matter, which can mimic a dark-energy component with $w_T=-1+2m/3$ for $B\propto a^{-m}$, but cannot replace $\Lambda$ without driving the matter density negative. In minimal EC the predicted amplitude is $B/(H_0/c)=\tfrac{1}{2}\Omega_m (H_0R/c)(v/c)^2\Hk_{\rm rel}\sim10^{-10}$, far below detectability; an observable effect therefore requires either a torsion coupling enhanced by $\gtrsim10^{8}$ or propagating torsion (Poincaré gauge theory). We list concrete observables, datasets and falsification criteria: a parity-odd filament-helicity statistic and parity-odd clustering in DESI, an apparent $\Omega_k\ge0$ in $H(z)$ with flat spatial distances, isotropic (not dipolar) cosmic birefringence, and galaxy-handedness monopoles. A baseline dry run on public DESI DR2 BAO gives $\Omega_{B0}<0.23$ (95\%, BAO only, $m=1$). The detection claimed in v1/v2 is withdrawn pending a mock-validated reanalysis.
+\end{abstract}
+
+\section{Hypothesis and scope}
+\textbf{H1 (causal link).} The macroscopic spin current carried by helical (vortical, chiral) motion of matter sources spacetime torsion through the Cartan equation.\\
+\textbf{H2 (chirality).} The late universe may carry a net kinetic helicity $\langle\Hk\rangle\neq0$, $\Hk\equiv\mathbf v\cdot\boldsymbol\omega$, $\boldsymbol\omega=\nabla\times\mathbf v$. If so, torsion has a non-zero isotropic, parity-odd mean. If $\langle\Hk\rangle=0$, only fluctuations remain.\\
+We do \emph{not} assume a global rotation or a preferred axis. A global rotation with $\omega\sim H_0$ is excluded by the cosmic microwave background (CMB), $(\omega/H)_0<5.2\times10^{-11}$ \cite{saadeh16}. The rate $\omega\simeq1.2\times10^{-18}\,{\rm s^{-1}}$ quoted in v1/v2 is reinterpreted as the \emph{local} vortical rate of cosmic flows: $v/R\simeq300\,{\rm km\,s^{-1}}/10\,{\rm Mpc}\simeq1.0\times10^{-18}\,{\rm s^{-1}}$. Filament rotation of this order has been reported observationally \cite{wang21}. Vorticity in large-scale structure is generated at shell crossing \cite{pueblas09}, so it is a late-time phenomenon.
+
+\section{From helical motion to axial torsion}
+In EC gravity the connection $\Gamma=\tilde\Gamma+K$ carries torsion $T^\lambda{}_{\mu\nu}=\Gamma^\lambda{}_{\mu\nu}-\Gamma^\lambda{}_{\nu\mu}$, fixed algebraically by the spin tensor $s_{\lambda\mu\nu}$ \cite{hehl76}. Its totally antisymmetric part obeys
+\begin{equation} T_{[\lambda\mu\nu]}=\kappa\, s_{[\lambda\mu\nu]},\qquad \kappa=8\pi G/c^4 \label{eq:cartan}\end{equation}
+(up to a convention-dependent $\mathcal O(1)$ factor). Consider matter whose coarse-grained elements carry intrinsic angular-momentum density $\boldsymbol\ell$ and move with velocity $\mathbf v$ relative to the cosmic frame. The convective spin current is $s_{ij}{}^{k}=s_{ij}v^k/c$, with $s_{ij}=\epsilon_{ijm}\ell^m$. Its totally antisymmetric part is
+\begin{equation} s_{[ijk]}=\frac{1}{3c}\,\epsilon_{ijk}\,\langle\boldsymbol\ell\cdot\mathbf v\rangle . \end{equation}
+This is non-zero only when spin is aligned with its own transport: that is helical motion. For eddies of size $R$, $\boldsymbol\ell\simeq\tfrac12\rho_m R^2\boldsymbol\omega$, so
+\begin{equation} s_A\equiv\tfrac16\epsilon^{ijk}s_{ijk}=\frac{\rho_m R^2}{6c}\,\langle\Hk\rangle ,\qquad
+B=\frac{8\pi G}{c^3}\,s_A . \label{eq:source}\end{equation}
+The kinetic helicity, a pseudoscalar and an ideal-fluid invariant \cite{moffatt69}, therefore sources a pseudoscalar torsion amplitude $B$. This is the only isotropic torsion mode vortical motion can source. The vector (trace) mode requires spin with a non-vanishing time component, which the Frenkel condition $s_{\mu\nu}u^\nu=0$ excludes for ordinary rotating matter.
+
+\paragraph{Magnitude.} Using $8\pi G\rho_m=3\Omega_mH_0^2$ and $\langle\Hk\rangle=\Hk_{\rm rel}\,v^2/R$ with $|\Hk_{\rm rel}|\le1$,
+\begin{equation} \frac{B}{H_0/c}=\frac{\Omega_m}{2}\,\frac{H_0R}{c}\Big(\frac{v}{c}\Big)^2\Hk_{\rm rel}\approx3.5\times10^{-10}\,\Hk_{\rm rel}\quad(R=10\,{\rm Mpc},\ v=300\,{\rm km\,s^{-1}}). \label{eq:mag}\end{equation}
+\emph{Minimal EC therefore predicts that helical cosmic flows produce torsion roughly ten orders of magnitude below $H_0/c$.} The suppression factors $H_0R/c\sim10^{-3}$ and $(v/c)^2\sim10^{-6}$ are generic. Laboratory bounds on background torsion ($\sim10^{-31}$\,GeV \cite{krt08}) are far above even $H_0/c\simeq1.5\times10^{-42}$\,GeV, so they do not constrain the model.
+
+\section{Torsion in FLRW cosmology}
+The most general torsion compatible with spatial homogeneity and isotropy is
+\begin{equation} T_{\lambda\mu\nu}=A(t)\,(h_{\lambda\mu}u_\nu-h_{\lambda\nu}u_\mu)+B(t)\,\epsilon_{\lambda\mu\nu\rho}u^\rho ,\end{equation}
+where $A$ is the parity-even (vector) mode and $B$ is the parity-odd axial or ``helical'' mode. Imposing $G_{(\mu\nu)}[\Gamma]=\kappa T_{\mu\nu}-\Lambda g_{\mu\nu}$ for a perfect fluid on a spatially flat FLRW metric gives (with $c=1$; the derivation script \texttt{derive\_ec\_frw.py} is provided)
+\begin{align}
+3H^2-6HA+3A^2-\tfrac34B^2&=\kappa\rho+\Lambda, \label{eq:fr}\\
+\frac{\ddot a}{a}&=-\frac{\kappa}{6}(\rho+3p)+\frac{\Lambda}{3}+\dot A+HA . \label{eq:ray}
+\end{align}
+The antisymmetric part of $G_{\mu\nu}$ vanishes identically. With $A=2\phi$ and $\phi\to-\phi$ (orientation convention), these reproduce the Friedmann and Raychaudhuri equations of Kranas et al.\ \cite{kranas19}. The new ingredient is the axial term. Setting $A=0$, as Sec.~2 implies for vortical sources, and taking dust ($p=0$):
+\begin{align}
+H^2&=\frac{\kappa\rho_m}{3}+\frac{\Lambda}{3}+\frac{B^2}{4},\\
+\frac{\ddot a}{a}&=-\frac{\kappa\rho_m}{6}+\frac{\Lambda}{3},\\
+\dot\rho_m+3H\rho_m&=-\frac{3}{2\kappa}\,B\,(\dot B+HB). \label{eq:exch}
+\end{align}
+\textbf{Consequences.}
+\begin{itemize}
+\item Axial torsion contributes $\rho_B=3B^2/4\kappa\ge0$ and $p_B=-B^2/4\kappa$, i.e.\ $w=-1/3$. It neither accelerates nor decelerates the expansion directly.
+\item For $B\propto a^{-1}$ matter is conserved and $\Omega_B\propto a^{-2}$. This mimics \emph{open} curvature in $H(z)$, but spatial distances stay flat ($D_M=\chi$). Prediction: any torsion-induced apparent curvature satisfies $\Omega_k^{\rm app}\ge0$, and it appears in $H(z)$ without the $\sinh$ distortion of $D_M$.
+\item For $B=B_0a^{-m}$, Eq.~(\ref{eq:exch}) integrates to $a^3\Omega_m(a)=\Omega_{m0}+\frac{2(1-m)}{3-2m}\Omega_{B0}(1-a^{3-2m})$. An observer who assumes conserved dust infers an extra dark component $\propto a^{-2m}$ with $w_T=-1+2m/3$. Here $m<0$ is phantom-like and $0<m<1$ is quintessence-like.
+\item A helicity history that rises with structure formation and later saturates gives $w_T<-1$ early and $w_T>-1$ late. Qualitatively this is the $w_0>-1$, $w_a<0$ behaviour preferred by DESI DR2 combined with CMB and supernovae \cite{desidr2}.
+\item In EC this torsion \emph{cannot replace} $\Lambda$. With $m=0$, an effective $\Omega_\Lambda^{\rm eff}=\Omega_{B0}/3\approx0.7$ would require $\Omega_{m0}<0$. Dark energy ``from torsion'' therefore requires physics beyond minimal EC: propagating torsion as in Poincaré gauge theory, whose odd-parity (pseudoscalar) mode can drive acceleration \cite{shie08,bhn11}.
+\end{itemize}
+
+\section{Falsifiable predictions and tests}
+Table~\ref{tab:tests} lists the tests. Two parameters control everything: the source $\langle\Hk\rangle$, measurable directly from galaxy surveys, and the effective coupling $\xi\equiv G_T/G$, with $\xi=1$ in EC. Torsion observables scale as $B\propto\xi\langle\Hk\rangle$.
+\begin{table}[h]\small\centering
+\begin{tabularx}{\textwidth}{p{2.7cm}p{3.3cm}X X}\toprule
+Observable & Data (baseline $\to$ decisive) & Prediction & Falsified if \\\midrule
+Filament helicity $h=\mathrm{sign}(\boldsymbol\Omega_{\rm fil}\cdot\hat e_{\rm saddle\to node})$ & DESI DR1 $\to$ DR2 (public 2027), DR3 & $\langle h\rangle\neq0$ (H2), isotropic monopole, sign constant with $z$ & $\langle h\rangle$ consistent with parity-symmetric mocks; or a dipole without a monopole \\
+Parity-odd 4PCF & DESI DR1 LRG (null, \cite{desi4pcf}) $\to$ DR2 & Non-zero only if $\langle\Hk\rangle\neq0$ in the initial conditions or dynamics & DR2 parity-odd 4PCF null at the level implied by $\langle h\rangle$ \\
+Apparent curvature in $H(z)$ & DESI DR2 BAO (dry run here) $\to$ DR2+CMB, DR3 & $\Omega_k^{\rm app}=\Omega_{B0}\ge0$, with flat $D_M$ & Apparent $\Omega_k<0$ at $>3\sigma$ rules out torsion as its cause; so does an $H(z)$ excess accompanied by curved $D_M$ \\
+Dark-energy shape & DESI DR2/DR3 + SNe & $w_T=-1+2m/3$; phantom crossing if helicity peaks late & $w(z)$ data with $w<-1$ today and no late helicity growth \\
+Cosmic birefringence & WMAP+Planck $0.342^\circ{}^{+0.094}_{-0.091}$ \cite{eskilt22}, ACT DR6 $0.215^\circ\pm0.074^\circ$ \cite{act25} $\to$ SO, LiteBIRD & With a photon--axial-torsion coupling $g$: isotropic $\beta\approx8^\circ g$ for $\Omega_{B0}=0.002$, $m=1$; \emph{no} dipole & A significant birefringence dipole; or isotropic $\beta=0$ \\
+Galaxy handedness & Legacy Surveys DR10, Euclid, Rubin (null so far \cite{patel24}) & S/Z monopole with sign equal to $\langle h\rangle$ & Mirror-debiased $|A|<1\%$ (95\%) while $\langle h\rangle\neq0$ \\
+Global rotation & Planck \cite{saadeh16} & None (no axis) & Already consistent \\\bottomrule
+\end{tabularx}\caption{Test matrix for the helical-torsion hypothesis.}\label{tab:tests}\end{table}
+
+\paragraph{Baseline dry run (not the DR2-galaxy test).} Fitting the background model of Sec.~3 to the public DESI DR2 BAO data vector \cite{desidr2} (BAO only, $H_0r_d$ free) recovers $\Omega_m=0.2975$ for $\Lambda$CDM ($\chi^2=10.3$ for 13 points). It gives $\Omega_{B0}<0.23$ (95\%) for $m=1$, and no constraint for $m\le0.5$, which is degenerate with $\Lambda$ (Fig.~\ref{fig:model}). Adding the CMB acoustic scale will tighten the $m=1$ bound to the $\sim10^{-3}$ level typical of curvature. That corresponds to $B_0\lesssim0.1H_0/c$, still $\sim10^{8}$ above minimal-EC expectations (Eq.~\ref{eq:mag}).
+\begin{figure}[h]\centering\includegraphics[width=\textwidth]{fig_torsion_model.png}
+\caption{Left: DESI DR2 BAO-only profile of the torsion energy fraction. Middle: distance signature. Right: minimal-EC prediction of Eq.~(\ref{eq:mag}) versus sensitivity.}\label{fig:model}\end{figure}
+
+\section{Status of the earlier DR1 claim}
+The 6.2\% skewness reported in v1/v2 is \textbf{withdrawn as unverified}, for four reasons.
+\begin{enumerate}
+\item With $r$ in Mpc, the estimator $\theta=\omega r\phi+z$ reduces to the redshift distribution, so its skewness is a survey-selection property; a null mock gives $-0.38$.
+\item The quoted errors are below the skewness sampling error $\sqrt{6/N}\approx0.027$.
+\item The analysis code was not published.
+\item Several references were incorrect.
+\end{enumerate}
+The discrete-brane (120\,Mpc) proposal is not required by the torsion hypothesis and is left for separate work. The replacement measurement is the filament-helicity statistic of Table~\ref{tab:tests}. It is pre-registered here: DisPerSE \cite{sousbie11} on DESI LSS catalogues, spin from the line-of-sight velocity difference across each spine following Wang et al.\ \cite{wang21}, and a flow direction from saddle to node. The null distribution comes from $\ge1000$ public DESI mocks and mirror-flipped data, with northern and southern galactic caps analysed separately.
+
+\section{Conclusion}
+``Torsion from helical vortex motion'' can be derived cleanly in Einstein--Cartan gravity. Kinetic helicity sources the isotropic axial torsion mode, which enters the expansion as a $w=-1/3$ term plus a matter--torsion energy exchange. The honest bottom line is quantitative. Minimal EC predicts unobservably small torsion, and it cannot make torsion the dark energy. The hypothesis becomes testable with DESI if the source is measured directly, through net filament helicity, and the coupling or dynamics is extended. Table~\ref{tab:tests} specifies how each version can be falsified.
+
+\paragraph{Data and code.} \texttt{derive\_ec\_frw.py} (symbolic derivation) and \texttt{torsion\_model.py} (background model and DESI DR2 BAO baseline) accompany this draft.
+
+\begin{thebibliography}{99}\small
+\bibitem{hehl76} F.~W.~Hehl, P.~von der Heyde, G.~D.~Kerlick, J.~M.~Nester, Rev.\ Mod.\ Phys.\ 48, 393 (1976).
+\bibitem{kranas19} D.~Kranas, C.~G.~Tsagas, J.~D.~Barrow, D.~Iosifidis, Eur.\ Phys.\ J.\ C 79, 341 (2019), arXiv:1809.10064.
+\bibitem{shie08} K.-F.~Shie, J.~M.~Nester, H.-J.~Yo, Phys.\ Rev.\ D 78, 023522 (2008), arXiv:0805.3834.
+\bibitem{bhn11} P.~Baekler, F.~W.~Hehl, J.~M.~Nester, Phys.\ Rev.\ D 83, 024001 (2011).
+\bibitem{moffatt69} H.~K.~Moffatt, J.\ Fluid Mech.\ 35, 117 (1969).
+\bibitem{pueblas09} S.~Pueblas, R.~Scoccimarro, Phys.\ Rev.\ D 80, 043504 (2009).
+\bibitem{wang21} P.~Wang et al., Nature Astron.\ 5, 839 (2021).
+\bibitem{saadeh16} D.~Saadeh et al., Phys.\ Rev.\ Lett.\ 117, 131302 (2016).
+\bibitem{krt08} V.~A.~Kosteleck\'y, N.~Russell, J.~D.~Tasson, Phys.\ Rev.\ Lett.\ 100, 111102 (2008).
+\bibitem{desidr2} DESI Collaboration, DESI DR2 Results II, arXiv:2503.14738.
+\bibitem{desi4pcf} Parity-odd 4PCF from DESI DR1 LRGs, arXiv:2512.20132.
+\bibitem{eskilt22} J.~R.~Eskilt, E.~Komatsu, Phys.\ Rev.\ D 106, 063503 (2022), arXiv:2205.13962.
+\bibitem{act25} P.~Diego-Palazuelos, E.~Komatsu, arXiv:2509.13654.
+\bibitem{patel24} D.~Patel, H.~Desmond, MNRAS 534, 1553 (2024).
+\bibitem{sousbie11} T.~Sousbie, MNRAS 414, 350 (2011).
+\end{thebibliography}
+\end{document}
