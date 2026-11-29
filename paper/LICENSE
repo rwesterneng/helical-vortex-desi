@@ -1,0 +1,15 @@
+Creative Commons Attribution 4.0 International
+
+The paper in this directory is licensed under CC BY 4.0. That covers
+helical_torsion_v3.tex, helical_torsion_v3.pdf, fig_torsion_model.png, and the
+archived drafts in archive/.
+
+The legal code is https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt this material for any purpose, including commercially,
+provided that you give appropriate credit, provide a link to the license, and
+indicate if changes were made. Credit the author, E. Rudy Westerneng, and the
+Zenodo concept DOI 10.5281/zenodo.17501443.
+
+The analysis code outside this directory is under the MIT License (see the
+repository root LICENSE).

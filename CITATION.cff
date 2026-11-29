@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or the accompanying paper, please cite the Zenodo
+  concept DOI. The paper text is CC BY 4.0; the code is MIT.
+title: "Spacetime torsion sourced by helical vortex motion"
+abstract: >-
+  Einstein–Cartan derivation of axial torsion sourced by helical vortex motion
+  of matter, with a flat FLRW background, a DESI DR2 BAO baseline, and
+  pre-registered tests. The 6.2% DESI DR1 filament claim in v1/v2 is withdrawn.
+  Minimal Einstein–Cartan torsion is about 1e8 below a DESI-scale density and
+  cannot replace Lambda.
+type: software
+authors:
+  - family-names: Westerneng
+    given-names: E. Rudy
+    email: rwesterneng@gmail.com
+    affiliation: Independent Researcher
+version: "3.0.0"
+date-released: "2026-11-29"
+license: MIT
+repository-code: "https://github.com/rwesterneng/helical-vortex-desi"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.17501443
+    description: Zenodo concept DOI for all versions of the paper
+preferred-citation:
+  type: article
+  title: >-
+    Spacetime Torsion from Helical Vortex Motion: an Einstein–Cartan
+    Derivation, Cosmological Consequences, and Falsifiable Tests for DESI
+  authors:
+    - family-names: Westerneng
+      given-names: E. Rudy
+  year: 2026
+  doi: 10.5281/zenodo.17501443
+  version: "3"
