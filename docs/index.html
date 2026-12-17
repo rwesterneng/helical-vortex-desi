@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SPACETIME TORSION FROM HELICAL VORTEX MOTION — v3 | westerneng.org</title>
+<meta name="description" content="Revised draft v3: spacetime torsion in the late universe sourced by helical vortex motion of matter. An Einstein–Cartan derivation, cosmological consequences, and falsifiable tests for DESI.">
+<meta name="author" content="Edward Rudy Westerneng">
+<meta name="citation_title" content="Spacetime Torsion from Helical Vortex Motion: an Einstein–Cartan Derivation, Cosmological Consequences, and Falsifiable Tests for DESI">
+<meta name="citation_author" content="Westerneng, E. Rudy">
+<meta name="citation_doi" content="10.5281/zenodo.24664989">
+<meta property="og:title" content="Spacetime Torsion from Helical Vortex Motion (v3)">
+<meta property="og:description" content="An Einstein–Cartan derivation, cosmological consequences, and falsifiable tests for DESI. E. Rudy Westerneng, revised draft v3, November 2026.">
+<meta property="og:image" content="./fig_torsion_model.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23000'/%3E%3Cpath d='M10 3 C24 8 24 13 10 16 C-4 19 -4 24 10 29 M22 3 C8 8 8 13 22 16 C36 19 36 24 22 29' fill='none' stroke='%2339FF14' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+  onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}],throwOnError:false})"></script>
+<style>
+:root{--ink:#39FF14;--dim:#1f8f0b;--bg:#000;--a1:#0d2b0d;--a2:#143d14;--mono:"JetBrains Mono","IBM Plex Mono","Fira Code",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--mono);font-size:16px;line-height:1.65}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(to bottom,rgba(57,255,20,.035) 0 1px,transparent 1px 3px);z-index:10}
+a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+a:hover{background:var(--ink);color:#000}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px 80px}
+header.bar{position:sticky;top:0;z-index:5;background:#000;border-bottom:1px solid var(--a2);padding:10px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px}
+header.bar b{letter-spacing:.08em}
+header.bar nav{display:flex;align-items:center;flex-wrap:wrap}
+header.bar nav a{margin-left:14px;text-decoration:none}
+header.bar nav a.home{margin-left:22px;border:1px solid var(--a2);padding:1px 8px;letter-spacing:.06em}
+header.bar nav a.home:hover{border-color:var(--ink)}
+.prompt::before{content:"rudy@westerneng:~$ ";color:var(--dim)}
+.cursor{display:inline-block;width:.6em;height:1.1em;background:var(--ink);vertical-align:-.2em;animation:blink 1.1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.hero{display:grid;grid-template-columns:minmax(180px,300px) 1fr;gap:40px;align-items:center;padding:56px 0 40px;border-bottom:1px dashed var(--a2)}
+.hero svg{width:100%;height:auto;filter:drop-shadow(0 0 14px rgba(57,255,20,.45))}
+h1{font-size:clamp(26px,4.4vw,44px);line-height:1.15;margin:.3em 0;letter-spacing:.02em;text-shadow:0 0 8px rgba(57,255,20,.35)}
+h2{font-size:20px;margin:56px 0 14px;padding:6px 10px;background:var(--a1);border-left:4px solid var(--ink);letter-spacing:.06em;scroll-margin-top:64px}
+h3{font-size:16px;margin:28px 0 8px;color:var(--ink)}
+h3::before{content:"> ";color:var(--dim)}
+p,li{color:#c8ffbd}
+.lead{font-size:18px;color:var(--ink)}
+.meta{font-size:14px}
+.def{border:1px solid var(--ink);padding:16px 18px;margin:18px 0;background:rgba(13,43,13,.55)}
+.def b{color:var(--ink)}
+.def p{margin:.4em 0}
+.tbl{overflow-x:auto;margin:14px 0;-webkit-overflow-scrolling:touch;contain:paint}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{border:1px solid var(--a2);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--a1);color:var(--ink)}
+td{color:#c8ffbd}
+caption,.caption{caption-side:bottom;text-align:left;font-size:13px;color:var(--dim);padding:8px 2px 0}
+.math{overflow-x:auto;padding:6px 0}
+@media (max-width:700px){.katex .katex-html .tag{position:static !important;display:inline-block;float:none;margin-left:1.5em;vertical-align:baseline}}
+.katex{color:var(--ink)}
+.katex-display{margin:.6em 0}
+pre{background:#030a03;border:1px solid var(--a2);padding:14px;overflow-x:auto;font-size:12.5px;line-height:1.45;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:16px 0}
+.card{border:1px solid var(--a2);padding:14px;background:#020802}
+.card a{display:block;margin-top:6px}
+figure{margin:22px 0;border:1px solid var(--a2);background:#020802;padding:10px}
+figure img{display:block;width:100%;height:auto;background:#fff;border:1px solid var(--a2)}
+figcaption{font-size:13px;color:var(--dim);padding:10px 2px 2px}
+figcaption b{color:var(--ink)}
+ol.refs{padding-left:2.2em;font-size:14px}
+ol.refs li{margin:.25em 0}
+.cite{font-size:.85em;white-space:nowrap}
+.withdrawn{border-color:#39FF14}
+@media (max-width:700px){
+p .katex, li .katex, td .katex, .def .katex{display:inline-block;max-width:100%;overflow-x:auto;overflow-y:hidden;vertical-align:middle;padding:2px 0}
+.tbl table{min-width:680px}
+.hero{grid-template-columns:1fr;text-align:left;padding-top:30px}.hero svg{max-width:200px}header.bar nav a.sec{display:none}header.bar nav a.home{margin-left:0}html,body{font-size:15px}table{font-size:13px}h2{scroll-margin-top:56px}}
+.swipe{display:none}
+@media (max-width:700px){.swipe{display:block;font-size:12px;color:var(--dim);margin:10px 0 -8px}}
+</style>
+</head>
+<body>
+<header class="bar"><b>WESTERNENG.ORG // TORSION_v3</b>
+<nav aria-label="Sections"><a class="sec" href="#hypothesis">01</a><a class="sec" href="#axial">02</a><a class="sec" href="#flrw">03</a><a class="sec" href="#tests">04</a><a class="sec" href="#status">05</a><a class="sec" href="#conclusion">06</a><a class="home" href="https://westerneng.org" target="_top" title="Home: Tao / Riemann page">[TAO] / [HOME]</a></nav></header>
+<main class="wrap">
+
+<section class="hero">
+<svg viewBox="0 0 1000 1000" role="img" aria-label="Helical vortex glyph: a double helix winding about a vertical axis, with swirl arrows indicating rotation and an arrow along the axis"><line x1="500" y1="50" x2="500" y2="950" stroke="#1f8f0b" stroke-width="5" stroke-dasharray="16 14"/><path d="M476,78 L500,34 L524,78" fill="none" stroke="#39FF14" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/><path d="M749.9,176.3 L749.5,177.6 L748.9,178.9 L748.0,180.2 L746.9,181.5 L745.6,182.8 L744.0,184.1 L742.1,185.4 L740.1,186.7 L737.8,188.0 L735.2,189.3 L732.4,190.6 L729.4,191.9 L726.2,193.2 L722.8,194.5 L719.1,195.8 L715.2,197.1 L711.1,198.4 L706.8,199.7 L702.3,201.0 L697.5,202.3 L692.6,203.6 L687.5,204.9 L682.2,206.2 L676.8,207.5 L671.1,208.8 L665.3,210.1 L659.4,211.4 L653.2,212.7 L646.9,214.0 L640.5,215.3 L634.0,216.6 L627.3,217.9 L620.4,219.2 L613.5,220.5 L606.4,221.8 L599.3,223.1 L592.0,224.4 L584.7,225.7 L577.3,227.0 L569.7,228.3 L562.2,229.6 L554.5,230.9 L546.8,232.2 L539.1,233.5 L531.3,234.8 L523.5,236.1 L515.7,237.4 L507.9,238.7 L500.0,240.0 L492.1,241.3 L484.3,242.6 L476.5,243.9 L468.7,245.2 L460.9,246.5 L453.2,247.8 L445.5,249.1 L437.8,250.4 L430.3,251.7 L422.7,253.0 L415.3,254.3 L408.0,255.6 L400.7,256.9 L393.6,258.2 L386.5,259.5 L379.6,260.8 L372.7,262.1 L366.0,263.4 L359.5,264.7 L353.1,266.0 L346.8,267.3 L340.6,268.6 L334.7,269.9 L328.9,271.2 L323.2,272.5 L317.8,273.8 L312.5,275.1 L307.4,276.4 L302.5,277.7 L297.7,279.0 L293.2,280.3 L288.9,281.6 L284.8,282.9 L280.9,284.2 L277.2,285.5 L273.8,286.8 L270.6,288.1 L267.6,289.4 L264.8,290.7 L262.2,292.0 L259.9,293.3 L257.9,294.6 L256.0,295.9 L254.4,297.2 L253.1,298.5 L252.0,299.8 L251.1,301.1 L250.5,302.4 L250.1,303.7 L250.0,305.0 L250.1,306.3" fill="none" stroke="#1f8f0b" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M749.9,436.3 L749.5,437.6 L748.9,438.9 L748.0,440.2 L746.9,441.5 L745.6,442.8 L744.0,444.1 L742.1,445.4 L740.1,446.7 L737.8,448.0 L735.2,449.3 L732.4,450.6 L729.4,451.9 L726.2,453.2 L722.8,454.5 L719.1,455.8 L715.2,457.1 L711.1,458.4 L706.8,459.7 L702.3,461.0 L697.5,462.3 L692.6,463.6 L687.5,464.9 L682.2,466.2 L676.8,467.5 L671.1,468.8 L665.3,470.1 L659.4,471.4 L653.2,472.7 L646.9,474.0 L640.5,475.3 L634.0,476.6 L627.3,477.9 L620.4,479.2 L613.5,480.5 L606.4,481.8 L599.3,483.1 L592.0,484.4 L584.7,485.7 L577.3,487.0 L569.7,488.3 L562.2,489.6 L554.5,490.9 L546.8,492.2 L539.1,493.5 L531.3,494.8 L523.5,496.1 L515.7,497.4 L507.9,498.7 L500.0,500.0 L492.1,501.3 L484.3,502.6 L476.5,503.9 L468.7,505.2 L460.9,506.5 L453.2,507.8 L445.5,509.1 L437.8,510.4 L430.3,511.7 L422.7,513.0 L415.3,514.3 L408.0,515.6 L400.7,516.9 L393.6,518.2 L386.5,519.5 L379.6,520.8 L372.7,522.1 L366.0,523.4 L359.5,524.7 L353.1,526.0 L346.8,527.3 L340.6,528.6 L334.7,529.9 L328.9,531.2 L323.2,532.5 L317.8,533.8 L312.5,535.1 L307.4,536.4 L302.5,537.7 L297.7,539.0 L293.2,540.3 L288.9,541.6 L284.8,542.9 L280.9,544.2 L277.2,545.5 L273.8,546.8 L270.6,548.1 L267.6,549.4 L264.8,550.7 L262.2,552.0 L259.9,553.3 L257.9,554.6 L256.0,555.9 L254.4,557.2 L253.1,558.5 L252.0,559.8 L251.1,561.1 L250.5,562.4 L250.1,563.7 L250.0,565.0 L250.1,566.3" fill="none" stroke="#1f8f0b" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M749.9,696.3 L749.5,697.6 L748.9,698.9 L748.0,700.2 L746.9,701.5 L745.6,702.8 L744.0,704.1 L742.1,705.4 L740.1,706.7 L737.8,708.0 L735.2,709.3 L732.4,710.6 L729.4,711.9 L726.2,713.2 L722.8,714.5 L719.1,715.8 L715.2,717.1 L711.1,718.4 L706.8,719.7 L702.3,721.0 L697.5,722.3 L692.6,723.6 L687.5,724.9 L682.2,726.2 L676.8,727.5 L671.1,728.8 L665.3,730.1 L659.4,731.4 L653.2,732.7 L646.9,734.0 L640.5,735.3 L634.0,736.6 L627.3,737.9 L620.4,739.2 L613.5,740.5 L606.4,741.8 L599.3,743.1 L592.0,744.4 L584.7,745.7 L577.3,747.0 L569.7,748.3 L562.2,749.6 L554.5,750.9 L546.8,752.2 L539.1,753.5 L531.3,754.8 L523.5,756.1 L515.7,757.4 L507.9,758.7 L500.0,760.0 L492.1,761.3 L484.3,762.6 L476.5,763.9 L468.7,765.2 L460.9,766.5 L453.2,767.8 L445.5,769.1 L437.8,770.4 L430.3,771.7 L422.7,773.0 L415.3,774.3 L408.0,775.6 L400.7,776.9 L393.6,778.2 L386.5,779.5 L379.6,780.8 L372.7,782.1 L366.0,783.4 L359.5,784.7 L353.1,786.0 L346.8,787.3 L340.6,788.6 L334.7,789.9 L328.9,791.2 L323.2,792.5 L317.8,793.8 L312.5,795.1 L307.4,796.4 L302.5,797.7 L297.7,799.0 L293.2,800.3 L288.9,801.6 L284.8,802.9 L280.9,804.2 L277.2,805.5 L273.8,806.8 L270.6,808.1 L267.6,809.4 L264.8,810.7 L262.2,812.0 L259.9,813.3 L257.9,814.6 L256.0,815.9 L254.4,817.2 L253.1,818.5 L252.0,819.8 L251.1,821.1 L250.5,822.4 L250.1,823.7 L250.0,825.0 L250.1,826.3" fill="none" stroke="#1f8f0b" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M500.0,110.0 L492.1,111.3 L484.3,112.6 L476.5,113.9 L468.7,115.2 L460.9,116.5 L453.2,117.8 L445.5,119.1 L437.8,120.4 L430.3,121.7 L422.7,123.0 L415.3,124.3 L408.0,125.6 L400.7,126.9 L393.6,128.2 L386.5,129.5 L379.6,130.8 L372.7,132.1 L366.0,133.4 L359.5,134.7 L353.1,136.0 L346.8,137.3 L340.6,138.6 L334.7,139.9 L328.9,141.2 L323.2,142.5 L317.8,143.8 L312.5,145.1 L307.4,146.4 L302.5,147.7 L297.7,149.0 L293.2,150.3 L288.9,151.6 L284.8,152.9 L280.9,154.2 L277.2,155.5 L273.8,156.8 L270.6,158.1 L267.6,159.4 L264.8,160.7 L262.2,162.0 L259.9,163.3 L257.9,164.6 L256.0,165.9 L254.4,167.2 L253.1,168.5 L252.0,169.8 L251.1,171.1 L250.5,172.4 L250.1,173.7 L250.0,175.0 L250.1,176.3" fill="none" stroke="#1f8f0b" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M749.9,306.3 L749.5,307.6 L748.9,308.9 L748.0,310.2 L746.9,311.5 L745.6,312.8 L744.0,314.1 L742.1,315.4 L740.1,316.7 L737.8,318.0 L735.2,319.3 L732.4,320.6 L729.4,321.9 L726.2,323.2 L722.8,324.5 L719.1,325.8 L715.2,327.1 L711.1,328.4 L706.8,329.7 L702.3,331.0 L697.5,332.3 L692.6,333.6 L687.5,334.9 L682.2,336.2 L676.8,337.5 L671.1,338.8 L665.3,340.1 L659.4,341.4 L653.2,342.7 L646.9,344.0 L640.5,345.3 L634.0,346.6 L627.3,347.9 L620.4,349.2 L613.5,350.5 L606.4,351.8 L599.3,353.1 L592.0,354.4 L584.7,355.7 L577.3,357.0 L569.7,358.3 L562.2,359.6 L554.5,360.9 L546.8,362.2 L539.1,363.5 L531.3,364.8 L523.5,366.1 L515.7,367.4 L507.9,368.7 L500.0,370.0 L492.1,371.3 L484.3,372.6 L476.5,373.9 L468.7,375.2 L460.9,376.5 L453.2,377.8 L445.5,379.1 L437.8,380.4 L430.3,381.7 L422.7,383.0 L415.3,384.3 L408.0,385.6 L400.7,386.9 L393.6,388.2 L386.5,389.5 L379.6,390.8 L372.7,392.1 L366.0,393.4 L359.5,394.7 L353.1,396.0 L346.8,397.3 L340.6,398.6 L334.7,399.9 L328.9,401.2 L323.2,402.5 L317.8,403.8 L312.5,405.1 L307.4,406.4 L302.5,407.7 L297.7,409.0 L293.2,410.3 L288.9,411.6 L284.8,412.9 L280.9,414.2 L277.2,415.5 L273.8,416.8 L270.6,418.1 L267.6,419.4 L264.8,420.7 L262.2,422.0 L259.9,423.3 L257.9,424.6 L256.0,425.9 L254.4,427.2 L253.1,428.5 L252.0,429.8 L251.1,431.1 L250.5,432.4 L250.1,433.7 L250.0,435.0 L250.1,436.3" fill="none" stroke="#1f8f0b" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M749.9,566.3 L749.5,567.6 L748.9,568.9 L748.0,570.2 L746.9,571.5 L745.6,572.8 L744.0,574.1 L742.1,575.4 L740.1,576.7 L737.8,578.0 L735.2,579.3 L732.4,580.6 L729.4,581.9 L726.2,583.2 L722.8,584.5 L719.1,585.8 L715.2,587.1 L711.1,588.4 L706.8,589.7 L702.3,591.0 L697.5,592.3 L692.6,593.6 L687.5,594.9 L682.2,596.2 L676.8,597.5 L671.1,598.8 L665.3,600.1 L659.4,601.4 L653.2,602.7 L646.9,604.0 L640.5,605.3 L634.0,606.6 L627.3,607.9 L620.4,609.2 L613.5,610.5 L606.4,611.8 L599.3,613.1 L592.0,614.4 L584.7,615.7 L577.3,617.0 L569.7,618.3 L562.2,619.6 L554.5,620.9 L546.8,622.2 L539.1,623.5 L531.3,624.8 L523.5,626.1 L515.7,627.4 L507.9,628.7 L500.0,630.0 L492.1,631.3 L484.3,632.6 L476.5,633.9 L468.7,635.2 L460.9,636.5 L453.2,637.8 L445.5,639.1 L437.8,640.4 L430.3,641.7 L422.7,643.0 L415.3,644.3 L408.0,645.6 L400.7,646.9 L393.6,648.2 L386.5,649.5 L379.6,650.8 L372.7,652.1 L366.0,653.4 L359.5,654.7 L353.1,656.0 L346.8,657.3 L340.6,658.6 L334.7,659.9 L328.9,661.2 L323.2,662.5 L317.8,663.8 L312.5,665.1 L307.4,666.4 L302.5,667.7 L297.7,669.0 L293.2,670.3 L288.9,671.6 L284.8,672.9 L280.9,674.2 L277.2,675.5 L273.8,676.8 L270.6,678.1 L267.6,679.4 L264.8,680.7 L262.2,682.0 L259.9,683.3 L257.9,684.6 L256.0,685.9 L254.4,687.2 L253.1,688.5 L252.0,689.8 L251.1,691.1 L250.5,692.4 L250.1,693.7 L250.0,695.0 L250.1,696.3" fill="none" stroke="#1f8f0b" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M749.9,826.3 L749.5,827.6 L748.9,828.9 L748.0,830.2 L746.9,831.5 L745.6,832.8 L744.0,834.1 L742.1,835.4 L740.1,836.7 L737.8,838.0 L735.2,839.3 L732.4,840.6 L729.4,841.9 L726.2,843.2 L722.8,844.5 L719.1,845.8 L715.2,847.1 L711.1,848.4 L706.8,849.7 L702.3,851.0 L697.5,852.3 L692.6,853.6 L687.5,854.9 L682.2,856.2 L676.8,857.5 L671.1,858.8 L665.3,860.1 L659.4,861.4 L653.2,862.7 L646.9,864.0 L640.5,865.3 L634.0,866.6 L627.3,867.9 L620.4,869.2 L613.5,870.5 L606.4,871.8 L599.3,873.1 L592.0,874.4 L584.7,875.7 L577.3,877.0 L569.7,878.3 L562.2,879.6 L554.5,880.9 L546.8,882.2 L539.1,883.5 L531.3,884.8 L523.5,886.1 L515.7,887.4 L507.9,888.7 L500.0,890.0" fill="none" stroke="#1f8f0b" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/><path d="M500.0,110.0 L507.9,111.3 L515.7,112.6 L523.5,113.9 L531.3,115.2 L539.1,116.5 L546.8,117.8 L554.5,119.1 L562.2,120.4 L569.7,121.7 L577.3,123.0 L584.7,124.3 L592.0,125.6 L599.3,126.9 L606.4,128.2 L613.5,129.5 L620.4,130.8 L627.3,132.1 L634.0,133.4 L640.5,134.7 L646.9,136.0 L653.2,137.3 L659.4,138.6 L665.3,139.9 L671.1,141.2 L676.8,142.5 L682.2,143.8 L687.5,145.1 L692.6,146.4 L697.5,147.7 L702.3,149.0 L706.8,150.3 L711.1,151.6 L715.2,152.9 L719.1,154.2 L722.8,155.5 L726.2,156.8 L729.4,158.1 L732.4,159.4 L735.2,160.7 L737.8,162.0 L740.1,163.3 L742.1,164.6 L744.0,165.9 L745.6,167.2 L746.9,168.5 L748.0,169.8 L748.9,171.1 L749.5,172.4 L749.9,173.7 L750.0,175.0 L749.9,176.3" fill="none" stroke="#39FF14" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M250.1,306.3 L250.5,307.6 L251.1,308.9 L252.0,310.2 L253.1,311.5 L254.4,312.8 L256.0,314.1 L257.9,315.4 L259.9,316.7 L262.2,318.0 L264.8,319.3 L267.6,320.6 L270.6,321.9 L273.8,323.2 L277.2,324.5 L280.9,325.8 L284.8,327.1 L288.9,328.4 L293.2,329.7 L297.7,331.0 L302.5,332.3 L307.4,333.6 L312.5,334.9 L317.8,336.2 L323.2,337.5 L328.9,338.8 L334.7,340.1 L340.6,341.4 L346.8,342.7 L353.1,344.0 L359.5,345.3 L366.0,346.6 L372.7,347.9 L379.6,349.2 L386.5,350.5 L393.6,351.8 L400.7,353.1 L408.0,354.4 L415.3,355.7 L422.7,357.0 L430.3,358.3 L437.8,359.6 L445.5,360.9 L453.2,362.2 L460.9,363.5 L468.7,364.8 L476.5,366.1 L484.3,367.4 L492.1,368.7 L500.0,370.0 L507.9,371.3 L515.7,372.6 L523.5,373.9 L531.3,375.2 L539.1,376.5 L546.8,377.8 L554.5,379.1 L562.2,380.4 L569.7,381.7 L577.3,383.0 L584.7,384.3 L592.0,385.6 L599.3,386.9 L606.4,388.2 L613.5,389.5 L620.4,390.8 L627.3,392.1 L634.0,393.4 L640.5,394.7 L646.9,396.0 L653.2,397.3 L659.4,398.6 L665.3,399.9 L671.1,401.2 L676.8,402.5 L682.2,403.8 L687.5,405.1 L692.6,406.4 L697.5,407.7 L702.3,409.0 L706.8,410.3 L711.1,411.6 L715.2,412.9 L719.1,414.2 L722.8,415.5 L726.2,416.8 L729.4,418.1 L732.4,419.4 L735.2,420.7 L737.8,422.0 L740.1,423.3 L742.1,424.6 L744.0,425.9 L745.6,427.2 L746.9,428.5 L748.0,429.8 L748.9,431.1 L749.5,432.4 L749.9,433.7 L750.0,435.0 L749.9,436.3" fill="none" stroke="#39FF14" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M250.1,566.3 L250.5,567.6 L251.1,568.9 L252.0,570.2 L253.1,571.5 L254.4,572.8 L256.0,574.1 L257.9,575.4 L259.9,576.7 L262.2,578.0 L264.8,579.3 L267.6,580.6 L270.6,581.9 L273.8,583.2 L277.2,584.5 L280.9,585.8 L284.8,587.1 L288.9,588.4 L293.2,589.7 L297.7,591.0 L302.5,592.3 L307.4,593.6 L312.5,594.9 L317.8,596.2 L323.2,597.5 L328.9,598.8 L334.7,600.1 L340.6,601.4 L346.8,602.7 L353.1,604.0 L359.5,605.3 L366.0,606.6 L372.7,607.9 L379.6,609.2 L386.5,610.5 L393.6,611.8 L400.7,613.1 L408.0,614.4 L415.3,615.7 L422.7,617.0 L430.3,618.3 L437.8,619.6 L445.5,620.9 L453.2,622.2 L460.9,623.5 L468.7,624.8 L476.5,626.1 L484.3,627.4 L492.1,628.7 L500.0,630.0 L507.9,631.3 L515.7,632.6 L523.5,633.9 L531.3,635.2 L539.1,636.5 L546.8,637.8 L554.5,639.1 L562.2,640.4 L569.7,641.7 L577.3,643.0 L584.7,644.3 L592.0,645.6 L599.3,646.9 L606.4,648.2 L613.5,649.5 L620.4,650.8 L627.3,652.1 L634.0,653.4 L640.5,654.7 L646.9,656.0 L653.2,657.3 L659.4,658.6 L665.3,659.9 L671.1,661.2 L676.8,662.5 L682.2,663.8 L687.5,665.1 L692.6,666.4 L697.5,667.7 L702.3,669.0 L706.8,670.3 L711.1,671.6 L715.2,672.9 L719.1,674.2 L722.8,675.5 L726.2,676.8 L729.4,678.1 L732.4,679.4 L735.2,680.7 L737.8,682.0 L740.1,683.3 L742.1,684.6 L744.0,685.9 L745.6,687.2 L746.9,688.5 L748.0,689.8 L748.9,691.1 L749.5,692.4 L749.9,693.7 L750.0,695.0 L749.9,696.3" fill="none" stroke="#39FF14" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M250.1,826.3 L250.5,827.6 L251.1,828.9 L252.0,830.2 L253.1,831.5 L254.4,832.8 L256.0,834.1 L257.9,835.4 L259.9,836.7 L262.2,838.0 L264.8,839.3 L267.6,840.6 L270.6,841.9 L273.8,843.2 L277.2,844.5 L280.9,845.8 L284.8,847.1 L288.9,848.4 L293.2,849.7 L297.7,851.0 L302.5,852.3 L307.4,853.6 L312.5,854.9 L317.8,856.2 L323.2,857.5 L328.9,858.8 L334.7,860.1 L340.6,861.4 L346.8,862.7 L353.1,864.0 L359.5,865.3 L366.0,866.6 L372.7,867.9 L379.6,869.2 L386.5,870.5 L393.6,871.8 L400.7,873.1 L408.0,874.4 L415.3,875.7 L422.7,877.0 L430.3,878.3 L437.8,879.6 L445.5,880.9 L453.2,882.2 L460.9,883.5 L468.7,884.8 L476.5,886.1 L484.3,887.4 L492.1,888.7 L500.0,890.0" fill="none" stroke="#39FF14" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M250.1,176.3 L250.5,177.6 L251.1,178.9 L252.0,180.2 L253.1,181.5 L254.4,182.8 L256.0,184.1 L257.9,185.4 L259.9,186.7 L262.2,188.0 L264.8,189.3 L267.6,190.6 L270.6,191.9 L273.8,193.2 L277.2,194.5 L280.9,195.8 L284.8,197.1 L288.9,198.4 L293.2,199.7 L297.7,201.0 L302.5,202.3 L307.4,203.6 L312.5,204.9 L317.8,206.2 L323.2,207.5 L328.9,208.8 L334.7,210.1 L340.6,211.4 L346.8,212.7 L353.1,214.0 L359.5,215.3 L366.0,216.6 L372.7,217.9 L379.6,219.2 L386.5,220.5 L393.6,221.8 L400.7,223.1 L408.0,224.4 L415.3,225.7 L422.7,227.0 L430.3,228.3 L437.8,229.6 L445.5,230.9 L453.2,232.2 L460.9,233.5 L468.7,234.8 L476.5,236.1 L484.3,237.4 L492.1,238.7 L500.0,240.0 L507.9,241.3 L515.7,242.6 L523.5,243.9 L531.3,245.2 L539.1,246.5 L546.8,247.8 L554.5,249.1 L562.2,250.4 L569.7,251.7 L577.3,253.0 L584.7,254.3 L592.0,255.6 L599.3,256.9 L606.4,258.2 L613.5,259.5 L620.4,260.8 L627.3,262.1 L634.0,263.4 L640.5,264.7 L646.9,266.0 L653.2,267.3 L659.4,268.6 L665.3,269.9 L671.1,271.2 L676.8,272.5 L682.2,273.8 L687.5,275.1 L692.6,276.4 L697.5,277.7 L702.3,279.0 L706.8,280.3 L711.1,281.6 L715.2,282.9 L719.1,284.2 L722.8,285.5 L726.2,286.8 L729.4,288.1 L732.4,289.4 L735.2,290.7 L737.8,292.0 L740.1,293.3 L742.1,294.6 L744.0,295.9 L745.6,297.2 L746.9,298.5 L748.0,299.8 L748.9,301.1 L749.5,302.4 L749.9,303.7 L750.0,305.0 L749.9,306.3" fill="none" stroke="#39FF14" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M250.1,436.3 L250.5,437.6 L251.1,438.9 L252.0,440.2 L253.1,441.5 L254.4,442.8 L256.0,444.1 L257.9,445.4 L259.9,446.7 L262.2,448.0 L264.8,449.3 L267.6,450.6 L270.6,451.9 L273.8,453.2 L277.2,454.5 L280.9,455.8 L284.8,457.1 L288.9,458.4 L293.2,459.7 L297.7,461.0 L302.5,462.3 L307.4,463.6 L312.5,464.9 L317.8,466.2 L323.2,467.5 L328.9,468.8 L334.7,470.1 L340.6,471.4 L346.8,472.7 L353.1,474.0 L359.5,475.3 L366.0,476.6 L372.7,477.9 L379.6,479.2 L386.5,480.5 L393.6,481.8 L400.7,483.1 L408.0,484.4 L415.3,485.7 L422.7,487.0 L430.3,488.3 L437.8,489.6 L445.5,490.9 L453.2,492.2 L460.9,493.5 L468.7,494.8 L476.5,496.1 L484.3,497.4 L492.1,498.7 L500.0,500.0 L507.9,501.3 L515.7,502.6 L523.5,503.9 L531.3,505.2 L539.1,506.5 L546.8,507.8 L554.5,509.1 L562.2,510.4 L569.7,511.7 L577.3,513.0 L584.7,514.3 L592.0,515.6 L599.3,516.9 L606.4,518.2 L613.5,519.5 L620.4,520.8 L627.3,522.1 L634.0,523.4 L640.5,524.7 L646.9,526.0 L653.2,527.3 L659.4,528.6 L665.3,529.9 L671.1,531.2 L676.8,532.5 L682.2,533.8 L687.5,535.1 L692.6,536.4 L697.5,537.7 L702.3,539.0 L706.8,540.3 L711.1,541.6 L715.2,542.9 L719.1,544.2 L722.8,545.5 L726.2,546.8 L729.4,548.1 L732.4,549.4 L735.2,550.7 L737.8,552.0 L740.1,553.3 L742.1,554.6 L744.0,555.9 L745.6,557.2 L746.9,558.5 L748.0,559.8 L748.9,561.1 L749.5,562.4 L749.9,563.7 L750.0,565.0 L749.9,566.3" fill="none" stroke="#39FF14" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M250.1,696.3 L250.5,697.6 L251.1,698.9 L252.0,700.2 L253.1,701.5 L254.4,702.8 L256.0,704.1 L257.9,705.4 L259.9,706.7 L262.2,708.0 L264.8,709.3 L267.6,710.6 L270.6,711.9 L273.8,713.2 L277.2,714.5 L280.9,715.8 L284.8,717.1 L288.9,718.4 L293.2,719.7 L297.7,721.0 L302.5,722.3 L307.4,723.6 L312.5,724.9 L317.8,726.2 L323.2,727.5 L328.9,728.8 L334.7,730.1 L340.6,731.4 L346.8,732.7 L353.1,734.0 L359.5,735.3 L366.0,736.6 L372.7,737.9 L379.6,739.2 L386.5,740.5 L393.6,741.8 L400.7,743.1 L408.0,744.4 L415.3,745.7 L422.7,747.0 L430.3,748.3 L437.8,749.6 L445.5,750.9 L453.2,752.2 L460.9,753.5 L468.7,754.8 L476.5,756.1 L484.3,757.4 L492.1,758.7 L500.0,760.0 L507.9,761.3 L515.7,762.6 L523.5,763.9 L531.3,765.2 L539.1,766.5 L546.8,767.8 L554.5,769.1 L562.2,770.4 L569.7,771.7 L577.3,773.0 L584.7,774.3 L592.0,775.6 L599.3,776.9 L606.4,778.2 L613.5,779.5 L620.4,780.8 L627.3,782.1 L634.0,783.4 L640.5,784.7 L646.9,786.0 L653.2,787.3 L659.4,788.6 L665.3,789.9 L671.1,791.2 L676.8,792.5 L682.2,793.8 L687.5,795.1 L692.6,796.4 L697.5,797.7 L702.3,799.0 L706.8,800.3 L711.1,801.6 L715.2,802.9 L719.1,804.2 L722.8,805.5 L726.2,806.8 L729.4,808.1 L732.4,809.4 L735.2,810.7 L737.8,812.0 L740.1,813.3 L742.1,814.6 L744.0,815.9 L745.6,817.2 L746.9,818.5 L748.0,819.8 L748.9,821.1 L749.5,822.4 L749.9,823.7 L750.0,825.0 L749.9,826.3" fill="none" stroke="#39FF14" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M140,330 A360,64 0 0 0 860,330" fill="none" stroke="#39FF14" stroke-width="9" stroke-linecap="round"/><path d="M830,300 L864,332 L824,354" fill="none" stroke="#39FF14" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/><path d="M860,660 A360,64 0 0 0 140,660" fill="none" stroke="#39FF14" stroke-width="9" stroke-linecap="round"/><path d="M170,630 L136,662 L176,684" fill="none" stroke="#39FF14" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/></svg>
+<div>
+<div class="prompt">cat ./torsion/abstract.txt</div>
+<h1>SPACETIME TORSION FROM HELICAL VORTEX MOTION</h1>
+<p class="lead">An Einstein–Cartan derivation, cosmological consequences, and falsifiable tests for DESI. Revised draft v3.</p>
+<p class="meta">Edward Rudy Westerneng · November 2026<br>DOI <a href="https://doi.org/10.5281/zenodo.24664989">10.5281/zenodo.24664989</a> · <a href="https://github.com/rwesterneng/helical-vortex-desi">github.com/rwesterneng/helical-vortex-desi</a><span class="cursor"></span></p>
+</div>
+</section>
+
+<h2 id="abstract">ABSTRACT</h2>
+<p>We state the hypothesis that <i>spacetime torsion in the late universe is sourced by helical vortex motion of matter</i> and derive its consequences in the simplest theory where torsion is tied to matter, Einstein–Cartan (EC) gravity. Coarse-graining the spin current of vortical eddies shows that the only torsion component compatible with large-scale homogeneity and isotropy that vortical motion can source is the axial (totally antisymmetric) mode, whose amplitude is proportional to the mean kinetic helicity \(\langle\mathbf v\cdot(\nabla\times\mathbf v)\rangle\). Solving the EC field equations for a Friedmann–Lemaître–Robertson–Walker (FLRW) metric with general isotropic torsion (verified symbolically, and consistent with Kranas et al. 2019), we find: (i) axial torsion enters the Friedmann equation as a positive energy density \(3B^2/4\kappa\) with \(w=-1/3\) when freely evolving; (ii) it does not directly accelerate the expansion; (iii) if its evolution departs from \(B\propto a^{-1}\) it exchanges energy with matter, which can mimic a dark-energy component with \(w_T=-1+2m/3\) for \(B\propto a^{-m}\), but cannot replace \(\Lambda\) without driving the matter density negative. In minimal EC the predicted amplitude is \(B/(H_0/c)=\tfrac{1}{2}\Omega_m (H_0R/c)(v/c)^2\mathcal H_{\rm rel}\sim10^{-10}\), far below detectability; an observable effect therefore requires either a torsion coupling enhanced by \(\gtrsim10^{8}\) or propagating torsion (Poincaré gauge theory). We list concrete observables, datasets and falsification criteria: a parity-odd filament-helicity statistic and parity-odd clustering in DESI, an apparent \(\Omega_k\ge0\) in \(H(z)\) with flat spatial distances, isotropic (not dipolar) cosmic birefringence, and galaxy-handedness monopoles. A baseline dry run on public DESI DR2 BAO gives \(\Omega_{B0}&lt;0.23\) (95%, BAO only, \(m=1\)). The detection claimed in v1/v2 is withdrawn pending a mock-validated reanalysis.</p>
+<p class="meta" style="color:var(--dim)">E. Rudy Westerneng, Independent Researcher, Barrie, Ontario. Revised draft v3 — supersedes Zenodo <a href="https://doi.org/10.5281/zenodo.17501444">10.5281/zenodo.17501444</a> and <a href="https://doi.org/10.5281/zenodo.17508469">10.5281/zenodo.17508469</a>.</p>
+
+<h2 id="hypothesis">01 // HYPOTHESIS AND SCOPE</h2>
+<div class="def"><p><b>H1 (causal link).</b> The macroscopic spin current carried by helical (vortical, chiral) motion of matter sources spacetime torsion through the Cartan equation.</p>
+<p><b>H2 (chirality).</b> The late universe may carry a net kinetic helicity \(\langle\mathcal H\rangle\neq0\), \(\mathcal H\equiv\mathbf v\cdot\boldsymbol\omega\), \(\boldsymbol\omega=\nabla\times\mathbf v\). If so, torsion has a non-zero isotropic, parity-odd mean. If \(\langle\mathcal H\rangle=0\), only fluctuations remain.</p></div>
+<p>We do <i>not</i> assume a global rotation or a preferred axis. A global rotation with \(\omega\sim H_0\) is excluded by the cosmic microwave background (CMB), \((\omega/H)_0&lt;5.2\times10^{-11}\) <span class="cite">[8]</span>. The rate \(\omega\simeq1.2\times10^{-18}\,{\rm s^{-1}}\) quoted in v1/v2 is reinterpreted as the <i>local</i> vortical rate of cosmic flows: \(v/R\simeq300\,{\rm km\,s^{-1}}/10\,{\rm Mpc}\simeq1.0\times10^{-18}\,{\rm s^{-1}}\). Filament rotation of this order has been reported observationally <span class="cite">[7]</span>. Vorticity in large-scale structure is generated at shell crossing <span class="cite">[6]</span>, so it is a late-time phenomenon.</p>
+
+<h2 id="axial">02 // FROM HELICAL MOTION TO AXIAL TORSION</h2>
+<p>In EC gravity the connection \(\Gamma=\tilde\Gamma+K\) carries torsion \(T^\lambda{}_{\mu\nu}=\Gamma^\lambda{}_{\mu\nu}-\Gamma^\lambda{}_{\nu\mu}\), fixed algebraically by the spin tensor \(s_{\lambda\mu\nu}\) <span class="cite">[1]</span>. Its totally antisymmetric part obeys</p>
+<div class="math">$$T_{[\lambda\mu\nu]}=\kappa\, s_{[\lambda\mu\nu]},\qquad \kappa=8\pi G/c^4 \tag{1}$$</div>
+<p>(up to a convention-dependent \(\mathcal O(1)\) factor). Consider matter whose coarse-grained elements carry intrinsic angular-momentum density \(\boldsymbol\ell\) and move with velocity \(\mathbf v\) relative to the cosmic frame. The convective spin current is \(s_{ij}{}^{k}=s_{ij}v^k/c\), with \(s_{ij}=\epsilon_{ijm}\ell^m\). Its totally antisymmetric part is</p>
+<div class="math">$$s_{[ijk]}=\frac{1}{3c}\,\epsilon_{ijk}\,\langle\boldsymbol\ell\cdot\mathbf v\rangle . \tag{2}$$</div>
+<p>This is non-zero only when spin is aligned with its own transport: that is helical motion. For eddies of size \(R\), \(\boldsymbol\ell\simeq\tfrac12\rho_m R^2\boldsymbol\omega\), so</p>
+<div class="math">$$s_A\equiv\tfrac16\epsilon^{ijk}s_{ijk}=\frac{\rho_m R^2}{6c}\,\langle\mathcal H\rangle ,\qquad
+B=\frac{8\pi G}{c^3}\,s_A . \tag{3}$$</div>
+<p>The kinetic helicity, a pseudoscalar and an ideal-fluid invariant <span class="cite">[5]</span>, therefore sources a pseudoscalar torsion amplitude \(B\). This is the only isotropic torsion mode vortical motion can source. The vector (trace) mode requires spin with a non-vanishing time component, which the Frenkel condition \(s_{\mu\nu}u^\nu=0\) excludes for ordinary rotating matter.</p>
+<h3>Magnitude</h3>
+<p>Using \(8\pi G\rho_m=3\Omega_mH_0^2\) and \(\langle\mathcal H\rangle=\mathcal H_{\rm rel}\,v^2/R\) with \(|\mathcal H_{\rm rel}|\le1\),</p>
+<div class="math">$$\frac{B}{H_0/c}=\frac{\Omega_m}{2}\,\frac{H_0R}{c}\Big(\frac{v}{c}\Big)^2\mathcal H_{\rm rel}\approx3.5\times10^{-10}\,\mathcal H_{\rm rel}\quad(R=10\,{\rm Mpc},\ v=300\,{\rm km\,s^{-1}}). \tag{4}$$</div>
+<p><i>Minimal EC therefore predicts that helical cosmic flows produce torsion roughly ten orders of magnitude below \(H_0/c\).</i> The suppression factors \(H_0R/c\sim10^{-3}\) and \((v/c)^2\sim10^{-6}\) are generic. Laboratory bounds on background torsion (\(\sim10^{-31}\,\)GeV <span class="cite">[9]</span>) are far above even \(H_0/c\simeq1.5\times10^{-42}\,\)GeV, so they do not constrain the model.</p>
+
+<h2 id="flrw">03 // TORSION IN FLRW COSMOLOGY</h2>
+<p>The most general torsion compatible with spatial homogeneity and isotropy is</p>
+<div class="math">$$T_{\lambda\mu\nu}=A(t)\,(h_{\lambda\mu}u_\nu-h_{\lambda\nu}u_\mu)+B(t)\,\epsilon_{\lambda\mu\nu\rho}u^\rho , \tag{5}$$</div>
+<p>where \(A\) is the parity-even (vector) mode and \(B\) is the parity-odd axial or “helical” mode. Imposing \(G_{(\mu\nu)}[\Gamma]=\kappa T_{\mu\nu}-\Lambda g_{\mu\nu}\) for a perfect fluid on a spatially flat FLRW metric gives (with \(c=1\); the derivation script <code>derive_ec_frw.py</code> is provided)</p>
+<div class="math">$$\begin{aligned}
+3H^2-6HA+3A^2-\tfrac34B^2&=\kappa\rho+\Lambda, &amp; (6)\\
+\frac{\ddot a}{a}&=-\frac{\kappa}{6}(\rho+3p)+\frac{\Lambda}{3}+\dot A+HA . &amp; (7)
+\end{aligned}$$</div>
+<p>The antisymmetric part of \(G_{\mu\nu}\) vanishes identically. With \(A=2\phi\) and \(\phi\to-\phi\) (orientation convention), these reproduce the Friedmann and Raychaudhuri equations of Kranas et al. <span class="cite">[2]</span>. The new ingredient is the axial term. Setting \(A=0\), as Sec. 2 implies for vortical sources, and taking dust (\(p=0\)):</p>
+<div class="math">$$\begin{aligned}
+H^2&=\frac{\kappa\rho_m}{3}+\frac{\Lambda}{3}+\frac{B^2}{4}, &amp; (8)\\
+\frac{\ddot a}{a}&=-\frac{\kappa\rho_m}{6}+\frac{\Lambda}{3}, &amp; (9)\\
+\dot\rho_m+3H\rho_m&=-\frac{3}{2\kappa}\,B\,(\dot B+HB). &amp; (10)
+\end{aligned}$$</div>
+<h3>Consequences</h3>
+<ul>
+<li>Axial torsion contributes \(\rho_B=3B^2/4\kappa\ge0\) and \(p_B=-B^2/4\kappa\), i.e. \(w=-1/3\). It neither accelerates nor decelerates the expansion directly.</li>
+<li>For \(B\propto a^{-1}\) matter is conserved and \(\Omega_B\propto a^{-2}\). This mimics <i>open</i> curvature in \(H(z)\), but spatial distances stay flat (\(D_M=\chi\)). Prediction: any torsion-induced apparent curvature satisfies \(\Omega_k^{\rm app}\ge0\), and it appears in \(H(z)\) without the \(\sinh\) distortion of \(D_M\).</li>
+<li>For \(B=B_0a^{-m}\), Eq. (10) integrates to \(a^3\Omega_m(a)=\Omega_{m0}+\frac{2(1-m)}{3-2m}\Omega_{B0}(1-a^{3-2m})\). An observer who assumes conserved dust infers an extra dark component \(\propto a^{-2m}\) with \(w_T=-1+2m/3\). Here \(m&lt;0\) is phantom-like and \(0&lt;m&lt;1\) is quintessence-like.</li>
+<li>A helicity history that rises with structure formation and later saturates gives \(w_T&lt;-1\) early and \(w_T&gt;-1\) late. Qualitatively this is the \(w_0&gt;-1\), \(w_a&lt;0\) behaviour preferred by DESI DR2 combined with CMB and supernovae <span class="cite">[10]</span>.</li>
+<li>In EC this torsion <i>cannot replace</i> \(\Lambda\). With \(m=0\), an effective \(\Omega_\Lambda^{\rm eff}=\Omega_{B0}/3\approx0.7\) would require \(\Omega_{m0}&lt;0\). Dark energy “from torsion” therefore requires physics beyond minimal EC: propagating torsion as in Poincaré gauge theory, whose odd-parity (pseudoscalar) mode can drive acceleration <span class="cite">[3, 4]</span>.</li>
+</ul>
+
+<h2 id="tests">04 // FALSIFIABLE PREDICTIONS AND TESTS</h2>
+<p>Table 1 lists the tests. Two parameters control everything: the source \(\langle\mathcal H\rangle\), measurable directly from galaxy surveys, and the effective coupling \(\xi\equiv G_T/G\), with \(\xi=1\) in EC. Torsion observables scale as \(B\propto\xi\langle\mathcal H\rangle\).</p>
+<p class="swipe">Swipe sideways to see all columns.</p>
+<div class="tbl">
+<table>
+<thead><tr><th>Observable</th><th>Data (baseline \(\to\) decisive)</th><th>Prediction</th><th>Falsified if</th></tr></thead>
+<tbody>
+<tr><td>Filament helicity \(h=\mathrm{sign}(\boldsymbol\Omega_{\rm fil}\cdot\hat e_{\rm saddle\to node})\)</td><td>DESI DR1 \(\to\) DR2 (public 2027), DR3</td><td>\(\langle h\rangle\neq0\) (H2), isotropic monopole, sign constant with \(z\)</td><td>\(\langle h\rangle\) consistent with parity-symmetric mocks; or a dipole without a monopole</td></tr>
+<tr><td>Parity-odd 4PCF</td><td>DESI DR1 LRG (null, <span class="cite">[11]</span>) \(\to\) DR2</td><td>Non-zero only if \(\langle\mathcal H\rangle\neq0\) in the initial conditions or dynamics</td><td>DR2 parity-odd 4PCF null at the level implied by \(\langle h\rangle\)</td></tr>
+<tr><td>Apparent curvature in \(H(z)\)</td><td>DESI DR2 BAO (dry run here) \(\to\) DR2+CMB, DR3</td><td>\(\Omega_k^{\rm app}=\Omega_{B0}\ge0\), with flat \(D_M\)</td><td>Apparent \(\Omega_k&lt;0\) at \(&gt;3\sigma\) rules out torsion as its cause; so does an \(H(z)\) excess accompanied by curved \(D_M\)</td></tr>
+<tr><td>Dark-energy shape</td><td>DESI DR2/DR3 + SNe</td><td>\(w_T=-1+2m/3\); phantom crossing if helicity peaks late</td><td>\(w(z)\) data with \(w&lt;-1\) today and no late helicity growth</td></tr>
+<tr><td>Cosmic birefringence</td><td>WMAP+Planck \(0.342^\circ{}^{+0.094}_{-0.091}\) <span class="cite">[12]</span>, ACT DR6 \(0.215^\circ\pm0.074^\circ\) <span class="cite">[13]</span> \(\to\) SO, LiteBIRD</td><td>With a photon–axial-torsion coupling \(g\): isotropic \(\beta\approx8^\circ g\) for \(\Omega_{B0}=0.002\), \(m=1\); <i>no</i> dipole</td><td>A significant birefringence dipole; or isotropic \(\beta=0\)</td></tr>
+<tr><td>Galaxy handedness</td><td>Legacy Surveys DR10, Euclid, Rubin (null so far <span class="cite">[14]</span>)</td><td>S/Z monopole with sign equal to \(\langle h\rangle\)</td><td>Mirror-debiased \(|A|&lt;1\%\) (95%) while \(\langle h\rangle\neq0\)</td></tr>
+<tr><td>Global rotation</td><td>Planck <span class="cite">[8]</span></td><td>None (no axis)</td><td>Already consistent</td></tr>
+</tbody>
+<caption>Table 1. Test matrix for the helical-torsion hypothesis.</caption>
+</table>
+</div>
+
+<h3>Baseline dry run (not the DR2-galaxy test)</h3>
+<p>Fitting the background model of Sec. 3 to the public DESI DR2 BAO data vector <span class="cite">[10]</span> (BAO only, \(H_0r_d\) free) recovers \(\Omega_m=0.2975\) for \(\Lambda\)CDM (\(\chi^2=10.3\) for 13 points). It gives \(\Omega_{B0}&lt;0.23\) (95%) for \(m=1\), and no constraint for \(m\le0.5\), which is degenerate with \(\Lambda\) (Fig. 1). Adding the CMB acoustic scale will tighten the \(m=1\) bound to the \(\sim10^{-3}\) level typical of curvature. That corresponds to \(B_0\lesssim0.1H_0/c\), still \(\sim10^{8}\) above minimal-EC expectations (Eq. (4)).</p>
+<p class="swipe">Swipe sideways to see all columns.</p>
+<div class="tbl">
+<table>
+<thead><tr><th>Quantity</th><th>Value</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>Data vector</td><td>DESI DR2 BAO</td><td>BAO only, \(H_0r_d\) free; 13 points</td></tr>
+<tr><td>\(\Lambda\)CDM fit</td><td>\(\Omega_m=0.2975\)</td><td>\(\chi^2=10.3\) for 13 points</td></tr>
+<tr><td>Torsion bound, \(m=1\)</td><td>\(\Omega_{B0}&lt;0.23\)</td><td>95%, BAO only</td></tr>
+<tr><td>Torsion bound, \(m\le0.5\)</td><td>No constraint</td><td>Degenerate with \(\Lambda\)</td></tr>
+<tr><td>Projected with CMB acoustic scale</td><td>\(\sim10^{-3}\) level for \(m=1\)</td><td>Typical of curvature; \(B_0\lesssim0.1H_0/c\), still \(\sim10^{8}\) above minimal-EC expectations</td></tr>
+</tbody>
+<caption>Table 2. DESI DR2 BAO-only dry run, as reported in v3.</caption>
+</table>
+</div>
+<figure>
+<img src="./fig_torsion_model.png" width="2080" height="598" alt="Three panels. Left: DESI DR2 BAO-only profile of the torsion energy fraction for m = 1.0, 0.5, 0.0 and −0.5. Middle: distance signature D_M over the same quantity in flat ΛCDM versus redshift. Right: minimal Einstein–Cartan prediction of helicity-sourced torsion versus eddy scale, compared with DESI+CMB sensitivity.">
+<figcaption><b>Fig. 1.</b> Left: DESI DR2 BAO-only profile of the torsion energy fraction. Middle: distance signature. Right: minimal-EC prediction of Eq. (4) versus sensitivity.</figcaption>
+</figure>
+
+<h2 id="status">05 // STATUS OF THE EARLIER DR1 CLAIM</h2>
+<p>The 6.2% skewness reported in v1/v2 is <b>withdrawn as unverified</b>, for four reasons.</p>
+<ol>
+<li>With \(r\) in Mpc, the estimator \(\theta=\omega r\phi+z\) reduces to the redshift distribution, so its skewness is a survey-selection property; a null mock gives \(-0.38\).</li>
+<li>The quoted errors are below the skewness sampling error \(\sqrt{6/N}\approx0.027\).</li>
+<li>The analysis code was not published.</li>
+<li>Several references were incorrect.</li>
+</ol>
+<p>The discrete-brane (120 Mpc) proposal is not required by the torsion hypothesis and is left for separate work. The replacement measurement is the filament-helicity statistic of Table 1. It is pre-registered here: DisPerSE <span class="cite">[15]</span> on DESI LSS catalogues, spin from the line-of-sight velocity difference across each spine following Wang et al. <span class="cite">[7]</span>, and a flow direction from saddle to node. The null distribution comes from \(\ge1000\) public DESI mocks and mirror-flipped data, with northern and southern galactic caps analysed separately.</p>
+
+<h2 id="conclusion">06 // CONCLUSION</h2>
+<p>“Torsion from helical vortex motion” can be derived cleanly in Einstein–Cartan gravity. Kinetic helicity sources the isotropic axial torsion mode, which enters the expansion as a \(w=-1/3\) term plus a matter–torsion energy exchange. The honest bottom line is quantitative. Minimal EC predicts unobservably small torsion, and it cannot make torsion the dark energy. The hypothesis becomes testable with DESI if the source is measured directly, through net filament helicity, and the coupling or dynamics is extended. Table 1 specifies how each version can be falsified.</p>
+<h3>Data and code</h3>
+<p><code>derive_ec_frw.py</code> (symbolic derivation) and <code>torsion_model.py</code> (background model and DESI DR2 BAO baseline) accompany this draft.</p>
+<div class="grid">
+<div class="card">PAPER (v3)<a href="https://zenodo.org/records/24664989">Zenodo record 24664989</a><a href="https://doi.org/10.5281/zenodo.24664989">DOI 10.5281/zenodo.24664989</a><a href="https://zenodo.org/records/24664989/files/helical_torsion_v3.pdf?download=1">PDF: helical_torsion_v3.pdf</a><a href="https://doi.org/10.5281/zenodo.17501443">Concept DOI (all versions) 10.5281/zenodo.17501443</a></div>
+<div class="card">CODE AND MODEL<a href="https://github.com/rwesterneng/helical-vortex-desi">github.com/rwesterneng/helical-vortex-desi</a><a href="https://github.com/rwesterneng/helical-vortex-desi/blob/main/scripts/derive_ec_frw.py">scripts/derive_ec_frw.py</a><a href="https://github.com/rwesterneng/helical-vortex-desi/blob/main/scripts/torsion_model.py">scripts/torsion_model.py</a><a href="https://github.com/rwesterneng/helical-vortex-desi/blob/main/paper/helical_torsion_v3.tex">paper/helical_torsion_v3.tex</a></div>
+<div class="card">HOME<a href="https://westerneng.org" target="_top">[TAO] / [HOME] — westerneng.org</a></div>
+</div>
+<h3>References</h3>
+<ol class="refs">
+<li>F. W. Hehl, P. von der Heyde, G. D. Kerlick, J. M. Nester, Rev. Mod. Phys. 48, 393 (1976).</li>
+<li>D. Kranas, C. G. Tsagas, J. D. Barrow, D. Iosifidis, Eur. Phys. J. C 79, 341 (2019), <a href="https://arxiv.org/abs/1809.10064">arXiv:1809.10064</a>.</li>
+<li>K.-F. Shie, J. M. Nester, H.-J. Yo, Phys. Rev. D 78, 023522 (2008), <a href="https://arxiv.org/abs/0805.3834">arXiv:0805.3834</a>.</li>
+<li>P. Baekler, F. W. Hehl, J. M. Nester, Phys. Rev. D 83, 024001 (2011).</li>
+<li>H. K. Moffatt, J. Fluid Mech. 35, 117 (1969).</li>
+<li>S. Pueblas, R. Scoccimarro, Phys. Rev. D 80, 043504 (2009).</li>
+<li>P. Wang et al., Nature Astron. 5, 839 (2021).</li>
+<li>D. Saadeh et al., Phys. Rev. Lett. 117, 131302 (2016).</li>
+<li>V. A. Kostelecký, N. Russell, J. D. Tasson, Phys. Rev. Lett. 100, 111102 (2008).</li>
+<li>DESI Collaboration, DESI DR2 Results II, <a href="https://arxiv.org/abs/2503.14738">arXiv:2503.14738</a>.</li>
+<li>Parity-odd 4PCF from DESI DR1 LRGs, <a href="https://arxiv.org/abs/2512.20132">arXiv:2512.20132</a>.</li>
+<li>J. R. Eskilt, E. Komatsu, Phys. Rev. D 106, 063503 (2022), <a href="https://arxiv.org/abs/2205.13962">arXiv:2205.13962</a>.</li>
+<li>P. Diego-Palazuelos, E. Komatsu, <a href="https://arxiv.org/abs/2509.13654">arXiv:2509.13654</a>.</li>
+<li>D. Patel, H. Desmond, MNRAS 534, 1553 (2024).</li>
+<li>T. Sousbie, MNRAS 414, 350 (2011).</li>
+</ol>
+
+<footer>WESTERNENG.ORG // TORSION_v3 · © 2026 Edward Rudy Westerneng · DOI <a href="https://doi.org/10.5281/zenodo.24664989">10.5281/zenodo.24664989</a><br><span class="prompt">exit 0</span></footer>
+</main>
+</body>
+</html>
